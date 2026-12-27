@@ -1,0 +1,373 @@
+{
+ "min_days": 167,
+ "specs": "{('2023-2024', 'max'): 56, ('2023-2024', 'mean'): 56, ('2024-2025', 'max'): 106, ('2024-2025', 'mean'): 106}",
+ "imputation_validation": {
+  "random10": {
+   "clim": {
+    "MAE": 12.84,
+    "bias": -0.47,
+    "cat_agree": 0.884,
+    "filled": 1.0
+   },
+   "ratio": {
+    "MAE": 8.25,
+    "bias": -0.52,
+    "cat_agree": 0.893,
+    "filled": 0.995
+   },
+   "knn": {
+    "MAE": 8.42,
+    "bias": -0.28,
+    "cat_agree": 0.91,
+    "filled": 1.0
+   }
+  },
+  "block7": {
+   "clim": {
+    "MAE": 13.67,
+    "bias": -0.65,
+    "cat_agree": 0.871,
+    "filled": 1.0
+   },
+   "ratio": {
+    "MAE": 8.84,
+    "bias": -0.93,
+    "cat_agree": 0.887,
+    "filled": 0.999
+   },
+   "knn": {
+    "MAE": 8.88,
+    "bias": -0.71,
+    "cat_agree": 0.904,
+    "filled": 1.0
+   }
+  }
+ },
+ "imputation_used": "knn",
+ "summary": {
+  "2023-2024|mean|chg_pct": {
+   "n": 56,
+   "min": -7.97,
+   "max": 1.43,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -5.61,
+   "b7_p_median": 0.034,
+   "b7_p_dominant_share": 0.7375,
+   "b30_p_median": 0.143,
+   "b30_p_dominant_share": 0.7865,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|mean|d_unh_pp": {
+   "n": 56,
+   "min": -9.79,
+   "max": 3.18,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -7.71,
+   "b7_p_median": 0.004,
+   "b7_p_dominant_share": 0.561,
+   "b30_p_median": 0.0615,
+   "b30_p_dominant_share": 0.674,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|max|chg_pct": {
+   "n": 56,
+   "min": -14.1,
+   "max": 2.19,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -12.6,
+   "b7_p_median": 0.0015,
+   "b7_p_dominant_share": 0.7275,
+   "b30_p_median": 0.0405,
+   "b30_p_dominant_share": 0.866,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|max|d_unh_pp": {
+   "n": 56,
+   "min": -31.51,
+   "max": 8.13,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -29.72,
+   "b7_p_median": 0.0005,
+   "b7_p_dominant_share": 0.798,
+   "b30_p_median": 0.013,
+   "b30_p_dominant_share": 0.8955,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|mean|chg_pct": {
+   "n": 106,
+   "min": -9.71,
+   "max": 0.71,
+   "share_pos": 0.019,
+   "share_neg": 0.981,
+   "b7_median": -4.79,
+   "b7_p_median": 0.0825,
+   "b7_p_dominant_share": 0.3485,
+   "b30_p_median": 0.164,
+   "b30_p_dominant_share": 0.388,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|mean|d_unh_pp": {
+   "n": 106,
+   "min": -1.32,
+   "max": 7.02,
+   "share_pos": 0.774,
+   "share_neg": 0.151,
+   "b7_median": 1.32,
+   "b7_p_median": 0.631,
+   "b7_p_dominant_share": 0.707,
+   "b30_p_median": 0.665,
+   "b30_p_dominant_share": 0.7325,
+   "category": "inconclusive (75-90%)"
+  },
+  "2024-2025|max|chg_pct": {
+   "n": 106,
+   "min": -7.15,
+   "max": 2.14,
+   "share_pos": 0.038,
+   "share_neg": 0.962,
+   "b7_median": -3.35,
+   "b7_p_median": 0.22,
+   "b7_p_dominant_share": 0.385,
+   "b30_p_median": 0.355,
+   "b30_p_dominant_share": 0.4885,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|max|d_unh_pp": {
+   "n": 106,
+   "min": -6.51,
+   "max": 8.19,
+   "share_pos": 0.16,
+   "share_neg": 0.821,
+   "b7_median": -3.06,
+   "b7_p_median": 0.4875,
+   "b7_p_dominant_share": 0.6905,
+   "b30_p_median": 0.6075,
+   "b30_p_dominant_share": 0.743,
+   "category": "inconclusive (75-90%)"
+  }
+ },
+ "eta2": {
+  "2023-2024|max|chg_pct": {
+   "qcB": 0.011,
+   "qcJ": 0.0,
+   "qcC": 0.044,
+   "days": 0.073,
+   "stations": 0.982
+  },
+  "2023-2024|max|d_unh_pp": {
+   "qcB": 0.0,
+   "qcJ": 0.001,
+   "qcC": 0.066,
+   "days": 0.068,
+   "stations": 0.997
+  },
+  "2023-2024|mean|chg_pct": {
+   "qcB": 0.029,
+   "qcJ": 0.009,
+   "qcC": 0.013,
+   "days": 0.053,
+   "stations": 0.934
+  },
+  "2023-2024|mean|d_unh_pp": {
+   "qcB": 0.0,
+   "qcJ": 0.001,
+   "qcC": 0.068,
+   "days": 0.038,
+   "stations": 0.98
+  },
+  "2024-2025|max|chg_pct": {
+   "qcB": 0.171,
+   "qcJ": 0.015,
+   "qcC": 0.198,
+   "days": 0.017,
+   "stations": 0.417
+  },
+  "2024-2025|max|d_unh_pp": {
+   "qcB": 0.054,
+   "qcJ": 0.009,
+   "qcC": 0.152,
+   "days": 0.042,
+   "stations": 0.695
+  },
+  "2024-2025|mean|chg_pct": {
+   "qcB": 0.048,
+   "qcJ": 0.009,
+   "qcC": 0.523,
+   "days": 0.024,
+   "stations": 0.229
+  },
+  "2024-2025|mean|d_unh_pp": {
+   "qcB": 0.005,
+   "qcJ": 0.004,
+   "qcC": 0.254,
+   "days": 0.074,
+   "stations": 0.515
+  }
+ },
+ "ranking2024": {
+  "(0, 0, 0, 0)": {
+   "n": 315,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 0, 1)": {
+   "n": 311,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 1, 0)": {
+   "n": 291,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 1, 1)": {
+   "n": 289,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 0, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 0, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 1, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 1, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 0, 0)": {
+   "n": 315,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 0, 1)": {
+   "n": 311,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 1, 0)": {
+   "n": 291,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 1, 1)": {
+   "n": 289,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 0, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 0, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 1, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 1, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  }
+ }
+}

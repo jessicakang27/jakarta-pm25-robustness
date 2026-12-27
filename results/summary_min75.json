@@ -1,0 +1,373 @@
+{
+ "min_days": 251,
+ "specs": "{('2023-2024', 'max'): 56, ('2023-2024', 'mean'): 56, ('2024-2025', 'max'): 69, ('2024-2025', 'mean'): 69}",
+ "imputation_validation": {
+  "random10": {
+   "clim": {
+    "MAE": 12.84,
+    "bias": -0.47,
+    "cat_agree": 0.884,
+    "filled": 1.0
+   },
+   "ratio": {
+    "MAE": 8.25,
+    "bias": -0.52,
+    "cat_agree": 0.893,
+    "filled": 0.995
+   },
+   "knn": {
+    "MAE": 8.42,
+    "bias": -0.28,
+    "cat_agree": 0.91,
+    "filled": 1.0
+   }
+  },
+  "block7": {
+   "clim": {
+    "MAE": 13.67,
+    "bias": -0.65,
+    "cat_agree": 0.871,
+    "filled": 1.0
+   },
+   "ratio": {
+    "MAE": 8.84,
+    "bias": -0.93,
+    "cat_agree": 0.887,
+    "filled": 0.999
+   },
+   "knn": {
+    "MAE": 8.88,
+    "bias": -0.71,
+    "cat_agree": 0.904,
+    "filled": 1.0
+   }
+  }
+ },
+ "imputation_used": "knn",
+ "summary": {
+  "2023-2024|mean|chg_pct": {
+   "n": 56,
+   "min": -7.97,
+   "max": 1.43,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -5.61,
+   "b7_p_median": 0.034,
+   "b7_p_dominant_share": 0.7375,
+   "b30_p_median": 0.143,
+   "b30_p_dominant_share": 0.7865,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|mean|d_unh_pp": {
+   "n": 56,
+   "min": -9.79,
+   "max": 3.18,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -7.71,
+   "b7_p_median": 0.004,
+   "b7_p_dominant_share": 0.561,
+   "b30_p_median": 0.0615,
+   "b30_p_dominant_share": 0.674,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|max|chg_pct": {
+   "n": 56,
+   "min": -14.1,
+   "max": 2.19,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -12.6,
+   "b7_p_median": 0.0015,
+   "b7_p_dominant_share": 0.7275,
+   "b30_p_median": 0.0405,
+   "b30_p_dominant_share": 0.866,
+   "category": "consistent (>=90%)"
+  },
+  "2023-2024|max|d_unh_pp": {
+   "n": 56,
+   "min": -31.51,
+   "max": 8.13,
+   "share_pos": 0.071,
+   "share_neg": 0.929,
+   "b7_median": -29.72,
+   "b7_p_median": 0.0005,
+   "b7_p_dominant_share": 0.798,
+   "b30_p_median": 0.013,
+   "b30_p_dominant_share": 0.8955,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|mean|chg_pct": {
+   "n": 69,
+   "min": -9.56,
+   "max": -0.81,
+   "share_pos": 0.0,
+   "share_neg": 1.0,
+   "b7_median": -5.33,
+   "b7_p_median": 0.065,
+   "b7_p_dominant_share": 0.5325,
+   "b30_p_median": 0.137,
+   "b30_p_dominant_share": 0.4825,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|mean|d_unh_pp": {
+   "n": 69,
+   "min": -1.32,
+   "max": 3.37,
+   "share_pos": 0.696,
+   "share_neg": 0.203,
+   "b7_median": 0.77,
+   "b7_p_median": 0.764,
+   "b7_p_dominant_share": 0.8065,
+   "b30_p_median": 0.756,
+   "b30_p_dominant_share": 0.799,
+   "category": "decision-dependent (<75%)"
+  },
+  "2024-2025|max|chg_pct": {
+   "n": 69,
+   "min": -7.15,
+   "max": -0.84,
+   "share_pos": 0.0,
+   "share_neg": 1.0,
+   "b7_median": -3.38,
+   "b7_p_median": 0.2355,
+   "b7_p_dominant_share": 0.504,
+   "b30_p_median": 0.36,
+   "b30_p_dominant_share": 0.535,
+   "category": "consistent (>=90%)"
+  },
+  "2024-2025|max|d_unh_pp": {
+   "n": 69,
+   "min": -6.51,
+   "max": 1.53,
+   "share_pos": 0.101,
+   "share_neg": 0.87,
+   "b7_median": -3.91,
+   "b7_p_median": 0.354,
+   "b7_p_dominant_share": 0.686,
+   "b30_p_median": 0.4985,
+   "b30_p_dominant_share": 0.7565,
+   "category": "inconclusive (75-90%)"
+  }
+ },
+ "eta2": {
+  "2023-2024|max|chg_pct": {
+   "qcB": 0.011,
+   "qcJ": 0.0,
+   "qcC": 0.044,
+   "days": 0.073,
+   "stations": 0.982
+  },
+  "2023-2024|max|d_unh_pp": {
+   "qcB": 0.0,
+   "qcJ": 0.001,
+   "qcC": 0.066,
+   "days": 0.068,
+   "stations": 0.997
+  },
+  "2023-2024|mean|chg_pct": {
+   "qcB": 0.029,
+   "qcJ": 0.009,
+   "qcC": 0.013,
+   "days": 0.053,
+   "stations": 0.934
+  },
+  "2023-2024|mean|d_unh_pp": {
+   "qcB": 0.0,
+   "qcJ": 0.001,
+   "qcC": 0.068,
+   "days": 0.038,
+   "stations": 0.98
+  },
+  "2024-2025|max|chg_pct": {
+   "qcB": 0.112,
+   "qcJ": 0.044,
+   "qcC": 0.282,
+   "days": 0.214,
+   "stations": 0.44
+  },
+  "2024-2025|max|d_unh_pp": {
+   "qcB": 0.026,
+   "qcJ": 0.025,
+   "qcC": 0.055,
+   "days": 0.028,
+   "stations": 0.86
+  },
+  "2024-2025|mean|chg_pct": {
+   "qcB": 0.031,
+   "qcJ": 0.003,
+   "qcC": 0.546,
+   "days": 0.282,
+   "stations": 0.213
+  },
+  "2024-2025|mean|d_unh_pp": {
+   "qcB": 0.002,
+   "qcJ": 0.01,
+   "qcC": 0.072,
+   "days": 0.082,
+   "stations": 0.701
+  }
+ },
+ "ranking2024": {
+  "(0, 0, 0, 0)": {
+   "n": 315,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 0, 1)": {
+   "n": 311,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 1, 0)": {
+   "n": 291,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 0, 1, 1)": {
+   "n": 289,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 0, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 0, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 1, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(0, 1, 1, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 0, 0)": {
+   "n": 315,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 0, 1)": {
+   "n": 311,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 1, 0)": {
+   "n": 291,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 0, 1, 1)": {
+   "n": 289,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 0, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 0, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 1, 0)": {
+   "n": 286,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  },
+  "(1, 1, 1, 1)": {
+   "n": 284,
+   "order": [
+    5,
+    2,
+    4,
+    1,
+    3
+   ]
+  }
+ }
+}
